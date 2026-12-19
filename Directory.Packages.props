@@ -1,0 +1,4 @@
+<Project>
+  <!-- Public tests at this convenience-solution level use the SDK's package pins. -->
+  <Import Project="sdk\Directory.Packages.props" />
+</Project>
